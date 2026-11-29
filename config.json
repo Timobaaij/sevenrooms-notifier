@@ -784,7 +784,7 @@
   },
   "searches": [
     {
-      "id": "Birthday",
+      "id": "Birthday Oma",
       "platform": "sevenrooms",
       "venues": [
         "oma"
@@ -800,7 +800,7 @@
       "window_end": "20:30",
       "notify": "push",
       "email_to": "",
-      "salt": "1795970902519"
+      "salt": "1795970915935"
     }
   ]
 }
