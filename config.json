@@ -782,5 +782,25 @@
     "lang": "en",
     "reset_nonce": "1794749343639"
   },
-  "searches": []
+  "searches": [
+    {
+      "id": "Birthday",
+      "platform": "sevenrooms",
+      "venues": [
+        "oma"
+      ],
+      "party_size": 2,
+      "date": "2027-01-08",
+      "dates": [
+        "2027-01-08"
+      ],
+      "num_days": 1,
+      "time_slot": "",
+      "window_start": "19:30",
+      "window_end": "20:30",
+      "notify": "push",
+      "email_to": "",
+      "salt": "1795970902519"
+    }
+  ]
 }
