@@ -55,6 +55,11 @@
       "slug": "automatdining"
     },
     {
+      "name": "B. Penhale",
+      "slug": "bpenhale",
+      "area": "Farringdon"
+    },
+    {
       "name": "Bambi",
       "slug": "bambi",
       "area": "Hackney"
@@ -158,6 +163,11 @@
     {
       "name": "Cassette Restaurant",
       "slug": "cassette"
+    },
+    {
+      "name": "Chelsea Counter",
+      "slug": "chelseacounter",
+      "area": "Chelsea"
     },
     {
       "name": "Chez Bruce",
