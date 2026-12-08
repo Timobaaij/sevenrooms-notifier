@@ -812,8 +812,7 @@
       "id": "Kricket",
       "platform": "sevenrooms",
       "venues": [
-        "kricketsoho",
-        "oudh1722"
+        "kricketsoho"
       ],
       "party_size": 6,
       "date": "2026-12-09",
@@ -826,7 +825,7 @@
       "window_end": "20:00",
       "notify": "push",
       "email_to": "",
-      "salt": "1796757023249"
+      "salt": "1796757036337"
     },
     {
       "id": "Oudh",
