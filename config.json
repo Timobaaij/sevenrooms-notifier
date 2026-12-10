@@ -807,25 +807,6 @@
       "notify": "push",
       "email_to": "",
       "salt": "1795970915935"
-    },
-    {
-      "id": "Oudh",
-      "platform": "sevenrooms",
-      "venues": [
-        "oudh1722"
-      ],
-      "party_size": 6,
-      "date": "2026-12-09",
-      "dates": [
-        "2026-12-09"
-      ],
-      "num_days": 1,
-      "time_slot": "",
-      "window_start": "18:00",
-      "window_end": "20:00",
-      "notify": "push",
-      "email_to": "",
-      "salt": "1796756851080"
     }
   ]
 }
